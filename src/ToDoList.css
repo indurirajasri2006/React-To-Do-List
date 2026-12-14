@@ -1,0 +1,83 @@
+body{
+    background-color: rgba(0, 0, 0, 0.9);
+}
+.to-do-list{
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 100px;
+}
+h1{
+  font-size: 4rem;
+  color:rgba(240, 248, 255, 0.959);
+}
+button{
+  font-size: 1.7rem;
+  font-weight: bold;
+  padding: 10px 20px;
+  color: rgba(255, 255, 255, 0.958);
+  border:none;
+  border-radius: 5px;
+  cursor:pointer;
+  transition:background-color 0.5 ease;
+}
+.add-button{
+  background-color: rgba(0, 128, 0, 0.918);
+}
+.add-button:hover{
+  background-color: rgba(0, 128, 0, 0.803);
+}
+.delete-button{
+  background-color: rgba(165, 42, 42, 0.94);
+}
+.delete-button:hover{
+  background-color: rgba(165, 42, 42, 0.819);
+}
+.move-button{
+  background-color: rgba(137, 43, 226, 0.808);
+}
+.move-button:hover{
+  background-color: rgba(137, 43, 226, 0.71);
+}
+input[type="text"]{
+  font-size: 1.5rem;
+  padding: 13px;
+  border: 12px;
+  border-radius: 7px;
+  color:rgba(0, 0, 0, 0.896)
+}
+
+input[type="checkbox"] {
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+}
+
+ol{
+  padding: 0;
+}
+li{
+  font-size: 3rem;
+  font-weight: bold;
+  padding: 20px;
+  background-color: bisque;
+  margin-bottom: 10px;
+  border: 3px solid rgba(245, 222, 179, 0.896);
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+}
+.text{
+  flex:1;
+}
+.delete-button,.move-button{
+  padding: 8px 13px;
+  font-size: 1.5rem;
+  margin-left: 10px;
+}
+.edit-button {
+    background-color: royalblue;
+}
+
+.edit-button:hover {
+    background-color: darkblue;
+}

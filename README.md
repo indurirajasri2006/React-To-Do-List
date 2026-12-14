@@ -47,6 +47,10 @@ A simple and interactive To-Do List application built using React.js.
    npm run dev
    ```
 
+## Application Screenshot
+
+![To-Do List Preview](screenshots/todo-preview.png)
+
 ## Author
 
 Induri Rajasri
